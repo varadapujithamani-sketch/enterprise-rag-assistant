@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-05-14",
+    "event": "failed_login",
+    "user": "john"
+  },
+  {
+    "timestamp": "2026-05-15",
+    "event": "password_reset",
+    "user": "alice"
+  }
+]
