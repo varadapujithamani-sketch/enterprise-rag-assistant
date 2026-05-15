@@ -1,7 +1,11 @@
 from groq import Groq
 import streamlit as st
 
+# Read API key from Streamlit secrets
 api_key = st.secrets["GROQ_API_KEY"]
+
+# Create Groq client
+client = Groq(api_key=api_key)
 
 
 def generate_response(query, documents):
